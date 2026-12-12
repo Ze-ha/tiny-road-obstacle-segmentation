@@ -1,0 +1,5 @@
+model,tiny_hits,fp_million
+clean_b8,202,88.0
+weather_b8,143,75.6
+rotate_b8,250,104.4
+weather_rotate_b8,196,99.3

@@ -1,0 +1,21 @@
+Model / training,Epochs / fit,Train W,Test W / mode,Rule,Tiny / 942,Med / 190,Large / 76,Near / 101,Mid / 132,Far / 154,Unk / 821,FP/M,IoU (%)
+"RF, original",32 trees,640,640,clear50,0,0,0,0,0,0,0,0.0,0.0
+"RF, original",32 trees,640,640,majority,286,10,7,2,18,54,229,7932.7,1.6
+"RF, mixed weather",32 trees,640,640,clear50,0,0,0,0,0,0,0,0.0,0.0
+"RF, mixed weather",32 trees,640,640,majority,185,30,11,15,11,35,165,9427.2,1.4
+"B0, original images + rotation (32 epochs)",32,640,640 global + 4 tiles,clear50,106,82,49,60,44,11,122,220.1,34.6
+"B0, weather + rotation (32 epochs)",32,640,640 global + 4 tiles,clear50,73,62,46,46,30,13,92,234.8,32.7
+B0 base (20 epochs at 640 px),20,640,1280,clear50,177,100,40,63,51,24,179,224.4,27.1
+B0 base + 8 epochs at 640 px,20 + 8,640,1280,clear50,280,88,29,57,59,47,234,225.6,24.9
+B0 base + 8 epochs at 960 px,20 + 8,640 to 960,1280,clear50,244,96,46,70,53,38,225,225.4,31.2
+B0 base + 8 epochs at 1280 px,20 + 8,640 to 1280,1280,clear50,197,85,57,67,52,25,195,142.4,43.7
+"B0 pilot, weather only (4 epochs)",4,640,640,rain100,42,34,42,21,14,10,73,377.5,22.1
+"B0 pilot, weather + rotation (4 epochs)",4,640,640,rain100,101,52,49,37,34,15,116,150.4,36.2
+RbA,pretrained,--,640,clear50,0,0,0,0,0,0,0,14.0,1.5
+DetSeg-R + RbA,pretrained,--,640 + boxes 1333,clear50,0,0,11,1,0,0,10,255.8,9.2
+RbA FT 13 | original,25,1280,1280,clear50,36,—,—,—,—,—,—,76.1,9.5
+RbA FT 14 | original + rotation,25,1280,1280,clear50,66,—,—,—,—,—,—,88.5,11.6
+RbA FT 15 | original + scaling,25,1280,1280,clear50,168,—,—,—,—,—,—,180.5,15.8
+RbA FT 16 | mixed weather,25,1280,1280,clear50,87,—,—,—,—,—,—,33.0,8.9
+RbA FT 17 | mixed weather + rotation,25,1280,1280,clear50,88,—,—,—,—,—,—,49.0,6.5
+RbA FT 18 | mixed weather + scaling,25,1280,1280,clear50,68,—,—,—,—,—,—,27.3,7.7

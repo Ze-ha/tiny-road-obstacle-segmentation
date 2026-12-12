@@ -1,0 +1,4 @@
+model,tiny_hits,fp_million
+clean_ce,0,0.0
+clean_wce,406,810.6
+clean_b8,202,88.0

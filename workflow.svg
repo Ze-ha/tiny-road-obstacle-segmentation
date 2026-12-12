@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 870" width="1440" height="870" font-family="Segoe UI, Arial, sans-serif">
+  <title>Tiny road obstacle segmentation under synthetic weather</title>
+  <desc>Split by driving sequence, compare baselines, augmentation and resolution, freeze validation thresholds, then test all methods on held-out routes.</desc>
+  <defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#62918F"/></marker></defs>
+  <rect x="0" y="0" width="1440" height="870" rx="0" fill="#F5F8FA"/>
+  <text x="54" y="48" text-anchor="start" font-size="18" font-weight="700" fill="#07756E">ZEYU ZHANG    /    COMPUTER VISION    +    FINAL PROJECT</text>
+  <text x="52" y="107" text-anchor="start" font-size="46" font-weight="700" fill="#173349">Tiny road obstacles under synthetic weather</text>
+  <rect x="54" y="139" width="1332" height="94" rx="12" fill="#173349"/>
+  <text x="82" y="178" text-anchor="start" font-size="24" font-weight="700" fill="white">01    Split SOD by video sequence</text>
+  <text x="83" y="211" text-anchor="start" font-size="19" font-weight="400" fill="#CCDFE6">Keep the original masks for evaluation. Use LiDAR for depth analysis and a separate fog simulation.</text>
+  <text x="1357" y="178" text-anchor="end" font-size="21" font-weight="600" fill="white">1,932 train     /     496 validation     /     491 test</text>
+  <path d="M720 233V270" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M720 250H267V270" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <path d="M720 250H1173V270" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="54" y="275" width="426" height="200" rx="12" fill="#E1EFEE"/>
+  <text x="76" y="310" text-anchor="start" font-size="16" font-weight="700" fill="#07756E">SLIDES   07   /   15–16</text>
+  <text x="76" y="349" text-anchor="start" font-size="27" font-weight="700" fill="#173349">Compare models</text>
+  <text x="76" y="385" text-anchor="start" font-size="19" font-weight="400" fill="#173349">Random Forest and SegFormer-B0</text>
+  <text x="76" y="416" text-anchor="start" font-size="19" font-weight="400" fill="#173349">RbA with and without DetSeg-R boxes</text>
+  <text x="76" y="447" text-anchor="start" font-size="19" font-weight="400" fill="#173349">Six RbA fine-tuning settings</text>
+  <path d="M267 475V512" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="507" y="275" width="426" height="200" rx="12" fill="#E1EFEE"/>
+  <text x="529" y="310" text-anchor="start" font-size="16" font-weight="700" fill="#07756E">SLIDES   10–12</text>
+  <text x="529" y="349" text-anchor="start" font-size="27" font-weight="700" fill="#173349">Test augmentation</text>
+  <text x="529" y="385" text-anchor="start" font-size="19" font-weight="400" fill="#173349">4 epochs · weather and ±7° roll</text>
+  <text x="529" y="416" text-anchor="start" font-size="19" font-weight="400" fill="#173349">32 epochs · clean vs. mixed weather</text>
+  <text x="529" y="447" text-anchor="start" font-size="19" font-weight="400" fill="#173349">Same rotation policy in both long runs</text>
+  <path d="M720 475V512" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="960" y="275" width="426" height="200" rx="12" fill="#E1EFEE"/>
+  <text x="982" y="310" text-anchor="start" font-size="16" font-weight="700" fill="#07756E">SLIDES   13</text>
+  <text x="982" y="349" text-anchor="start" font-size="27" font-weight="700" fill="#173349">Vary resolution</text>
+  <text x="982" y="385" text-anchor="start" font-size="19" font-weight="400" fill="#173349">20 epochs at 640 px, then 8 more</text>
+  <text x="982" y="416" text-anchor="start" font-size="19" font-weight="400" fill="#173349">Fine-tune at 640, 960 or 1280 px</text>
+  <text x="982" y="447" text-anchor="start" font-size="19" font-weight="400" fill="#173349">Test each checkpoint at all three widths</text>
+  <path d="M1173 475V512" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="54" y="517" width="1332" height="92" rx="12" fill="#FFFFFF"/>
+  <text x="82" y="553" text-anchor="start" font-size="24" font-weight="700" fill="#173349">02    Set the mask rule on validation data</text>
+  <text x="83" y="586" text-anchor="start" font-size="20" font-weight="400" fill="#173349">Freeze each cutoff before testing. Use clear 50 FP/M for most runs, medium rain 100 FP/M for the batch-4 pilot.</text>
+  <path d="M720 609V643" stroke="#62918F" stroke-width="2.5" fill="none" marker-end="url(#arrow)"/>
+  <rect x="54" y="648" width="1332" height="91" rx="12" fill="#FFFFFF"/>
+  <text x="82" y="683" text-anchor="start" font-size="24" font-weight="700" fill="#173349">03    Score the same two held-out routes</text>
+  <text x="83" y="716" text-anchor="start" font-size="20" font-weight="400" fill="#173349">Compare clear, rain, fog, snow and low light. Break down hits by original area and relative depth. Check argmax separately.</text>
+  <rect x="54" y="764" width="1332" height="74" rx="12" fill="#173349"/>
+  <text x="82" y="810" text-anchor="start" font-size="21" font-weight="600" fill="#ffffff">Tiny hit    ≥ 50% of a 1–255 px region</text>
+  <text x="600" y="810" text-anchor="start" font-size="21" font-weight="600" fill="#ffffff">FP per million valid pixels</text>
+  <text x="1100" y="810" text-anchor="start" font-size="21" font-weight="600" fill="#ffffff">Obstacle IoU</text>
+</svg>

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+checkpoints/*
+!checkpoints/.gitkeep
+results/predictions/*
+results/manifest.csv
+results/runs/
+.venv/
+
+!checkpoints/SHA256SUMS

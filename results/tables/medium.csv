@@ -1,0 +1,17 @@
+Model / training,Test W / mode,Rule,Original,Rain,Fog,Snow,Low light
+"B0, original images + rotation (32 epochs)",640 global + 4 tiles,clear50,106 / 220.1,55 / 223.8,0 / 45.7,1 / 192.5,129 / 234.0
+"B0, weather + rotation (32 epochs)",640 global + 4 tiles,clear50,73 / 234.8,55 / 250.9,1 / 184.2,7 / 154.4,94 / 308.3
+B0 base (20 epochs at 640 px),1280,clear50,177 / 224.4,161 / 232.2,4 / 84.5,19 / 195.4,210 / 207.4
+B0 base + 8 epochs at 640 px,1280,clear50,280 / 225.6,238 / 207.1,0 / 17.6,41 / 229.4,290 / 187.2
+B0 base + 8 epochs at 960 px,1280,clear50,244 / 225.4,176 / 207.2,0 / 56.9,14 / 157.5,215 / 209.7
+B0 base + 8 epochs at 1280 px,1280,clear50,197 / 142.4,160 / 131.3,1 / 54.2,10 / 51.9,203 / 131.0
+"B0 pilot, weather only (4 epochs)",640,rain100,42 / 377.5,37 / 404.1,3 / 217.6,7 / 306.4,68 / 417.1
+"B0 pilot, weather + rotation (4 epochs)",640,rain100,101 / 150.4,84 / 172.9,6 / 118.3,9 / 80.2,107 / 150.0
+RbA,640,clear50,0 / 14.0,0 / 27.6,0 / 1.7,0 / 20.0,0 / 21.6
+DetSeg-R + RbA,640 + boxes 1333,clear50,0 / 255.8,0 / 365.5,0 / 41.5,0 / 61.3,0 / 643.1
+RbA FT 13 | original,1280,clear50,36 / 76.1,116 / 107.7,0 / 0.6,59 / 113.4,81 / 72.8
+RbA FT 14 | original + rotation,1280,clear50,66 / 88.5,147 / 122.3,0 / 1.0,80 / 124.9,121 / 89.8
+RbA FT 15 | original + scaling,1280,clear50,168 / 180.5,216 / 228.7,0 / 7.1,116 / 203.0,194 / 131.3
+RbA FT 16 | mixed weather,1280,clear50,87 / 33.0,98 / 30.8,6 / 3.0,54 / 46.2,127 / 45.4
+RbA FT 17 | mixed weather + rotation,1280,clear50,88 / 49.0,128 / 49.3,5 / 1.3,59 / 61.7,126 / 59.9
+RbA FT 18 | mixed weather + scaling,1280,clear50,68 / 27.3,92 / 32.3,1 / 0.9,21 / 25.1,112 / 26.3

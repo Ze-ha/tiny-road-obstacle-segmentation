@@ -1,0 +1,13 @@
+model,source,condition,rule,threshold,tiny_hits,tiny_total,hit_256_1023,hit_1024plus,fp_million,iou
+ft960_single1280,results/research10h/scale/models/whole_960/epoch_8,original,argmax,0.0,333,942,113,60,390.79958347476804,0.34115934115934116
+ft960_single1280,results/research10h/scale/models/whole_960/epoch_8,original,clear50,3.005889892578125,244,942,96,46,225.40273534736366,0.31166304037375975
+weather_b4_single640,results/final_study/models/mix_s302_e4_b4_fp32,fog_medium,rain100,-0.19063645601272583,3,942,13,28,217.62603600927812,0.16130142438403117
+weather_b4_single640,results/final_study/models/mix_s302_e4_b4_fp32,low_light_medium,rain100,-0.19063645601272583,68,942,22,36,417.1108600644942,0.18644375724777734
+weather_b4_single640,results/final_study/models/mix_s302_e4_b4_fp32,original,rain100,-0.19063645601272583,42,942,34,42,377.5422889794071,0.22142563989629527
+weather_b4_single640,results/final_study/models/mix_s302_e4_b4_fp32,rain_medium,rain100,-0.19063645601272583,37,942,23,36,404.0657176397375,0.18041748045443082
+weather_b4_single640,results/final_study/models/mix_s302_e4_b4_fp32,snow_medium,rain100,-0.19063645601272583,7,942,8,20,306.3741089613035,0.08618826384415706
+weather_rotate_b4_single640,results/final_study/models/rotate7_s302_e4_b4_fp32,fog_medium,rain100,-0.2483050525188446,6,942,30,30,118.3499165535189,0.23281503051995112
+weather_rotate_b4_single640,results/final_study/models/rotate7_s302_e4_b4_fp32,low_light_medium,rain100,-0.2483050525188446,107,942,35,40,149.9561552387418,0.3128992638287462
+weather_rotate_b4_single640,results/final_study/models/rotate7_s302_e4_b4_fp32,original,rain100,-0.2483050525188446,101,942,52,49,150.40476847137361,0.36227357743865857
+weather_rotate_b4_single640,results/final_study/models/rotate7_s302_e4_b4_fp32,rain_medium,rain100,-0.2483050525188446,84,942,42,42,172.88404828581128,0.3063413339362868
+weather_rotate_b4_single640,results/final_study/models/rotate7_s302_e4_b4_fp32,snow_medium,rain100,-0.2483050525188446,9,942,13,21,80.18906285358679,0.13340238559109555

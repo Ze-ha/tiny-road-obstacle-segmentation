@@ -1,0 +1,3 @@
+model,condition,tiny_hits,fp_million
+weather_b4,depth_fog,0,425.1
+weather_rotate_b4,depth_fog,3,183.6

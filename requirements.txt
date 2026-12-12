@@ -1,0 +1,11 @@
+# I use the same image transforms as the original SOD runs.
+numpy==1.26.4
+scipy==1.15.3
+opencv-python-headless==4.11.0.86
+albumentations==2.0.8
+albucore==0.0.24
+pillow==11.3.0
+torch>=2.5
+torchvision>=0.20
+transformers==4.57.6
+safetensors>=0.5
